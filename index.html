@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff4f7">
+<title>Яэ Мико — личное досье</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff5f7;--ink:#654b59;--muted:#987d8b;--rose:#c77e9b;--deep:#a85f7e;--line:#efdce4;--soft:#f9e9ef}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:18px;line-height:1.9;font-weight:400}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.34;background-image:radial-gradient(#d9a9bb .7px,transparent .7px);background-size:19px 19px;z-index:-1}
+a{color:inherit;text-decoration:none}
+.topline{height:5px;background:linear-gradient(90deg,#e9bdcc,#c77e9b,#ead1dc)}
+header{position:sticky;top:0;z-index:5;background:rgba(255,248,250,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{max-width:1000px;margin:auto;padding:15px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-family:"Playfair Display",serif;font-style:italic;font-size:17px;color:var(--deep);white-space:nowrap}
+nav{display:flex;gap:22px;flex-wrap:wrap;justify-content:flex-end}
+nav a{font-family:"DM Sans",sans-serif;font-size:10px;font-style:normal;color:var(--muted);letter-spacing:.04em}
+nav a:hover{color:var(--deep)}
+main{max-width:1000px;margin:auto;padding:0 24px}
+.hero{padding:100px 0 85px;position:relative}
+.hero:after{content:"✿";position:absolute;right:6%;top:72px;font-size:clamp(100px,20vw,220px);line-height:1;color:#f4dfe7;z-index:-1;transform:rotate(13deg)}
+.overline{font-family:"DM Sans",sans-serif;font-style:normal;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--rose);font-weight:600}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:500}
+h1{font-size:clamp(58px,10vw,105px);line-height:1.06;letter-spacing:-.045em;margin:20px 0 12px;color:#704b5e}
+h1 em{font-weight:500;color:var(--rose)}
+.hero-sub{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(21px,3vw,28px);color:#a8758b;margin:0 0 25px}
+.hero-copy{max-width:650px;color:var(--muted);font-size:20px}
+.hero-bottom{display:flex;align-items:center;gap:15px;margin-top:35px;flex-wrap:wrap}
+.pill{font-family:"DM Sans",sans-serif;font-style:normal;border:1px solid #e7cbd6;border-radius:50px;padding:7px 14px;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#9d6c82;background:rgba(255,255,255,.45)}
+.scroll{font-family:"DM Sans",sans-serif;font-style:normal;font-size:10px;color:var(--deep);letter-spacing:.12em;text-transform:uppercase;margin-left:8px}
+section{padding:65px 0;border-top:1px solid var(--line)}
+.heading{display:flex;align-items:center;gap:15px;margin-bottom:30px}
+.heading .index{font-family:"DM Sans",sans-serif;font-style:normal;font-size:10px;letter-spacing:.18em;color:var(--rose);font-weight:600}
+h2{font-size:clamp(36px,6vw,54px);margin:0;color:#704b5e}
+.heading .hint{font-family:"DM Sans",sans-serif;font-style:normal;margin-left:auto;font-size:9px;color:#b493a2;letter-spacing:.15em;text-transform:uppercase}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.card{background:rgba(255,251,252,.8);border:1px solid var(--line);border-radius:5px;padding:23px 25px;box-shadow:0 8px 25px rgba(145,92,117,.035)}
+.card small{display:block;font-family:"DM Sans",sans-serif;font-style:normal;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--rose);margin-bottom:8px}
+.card strong{font-family:"Playfair Display",serif;font-style:italic;font-size:25px;font-weight:500;color:#704b5e}
+.card p{font-size:17px;color:var(--muted);margin:7px 0 0}
+.prose{max-width:820px}
+.prose p{font-size:19px;color:#866d7a;line-height:1.95;margin:0 0 19px}
+.prose p:last-child{margin-bottom:0}
+.feature{background:linear-gradient(120deg,#fffafb,#fbedf2);border:1px solid var(--line);padding:28px 30px;border-radius:5px;max-width:820px}
+.feature p{margin:0;color:#866d7a;font-size:19px;line-height:1.95}
+footer{padding:48px 20px 58px;text-align:center;color:#b493a2;font-family:"DM Sans",sans-serif;font-style:normal;font-size:10px;letter-spacing:.15em}
+footer b{display:block;margin-top:10px;font-family:"Playfair Display",serif;font-style:italic;font-size:19px;color:var(--rose);font-weight:500;letter-spacing:.04em}
+@media(max-width:700px){
+ .nav{align-items:flex-start;flex-direction:column;padding:13px 18px;gap:9px}
+ nav{gap:13px;justify-content:flex-start}
+ main{padding:0 19px}
+ .hero{padding:75px 0 65px}
+ .hero:after{right:0;top:45px;font-size:130px}
+ .cards{grid-template-columns:1fr}
+ section{padding:52px 0}
+ .heading{flex-wrap:wrap;gap:10px}
+ .heading .hint{width:100%;margin-left:28px}
+ .prose p,.feature p{font-size:18px}
+}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header><div class="nav">
+ <a class="brand" href="#home">YAE MIKO · PROFILE</a>
+ <nav><a href="#profile">Профиль</a><a href="#look">Внешность</a><a href="#personality">Характер</a><a href="#past">История</a><a href="#notes">Детали</a></nav>
+</div></header>
+<main id="home">
+ <div class="hero">
+  <div class="overline">персональная карточка · фигурное катание</div>
+  <h1>Яэ <em>Мико</em></h1>
+  <p class="hero-sub">Изящность в движении, характер — вне льда.</p>
+  <p class="hero-copy">Семнадцать лет. Розовые волосы, внимательный взгляд и привычка превращать даже маленькую неудачу в повод стать лучше. Её история — о возвращении к любимому делу и обретении уверенности в себе.</p>
+  <div class="hero-bottom"><span class="pill">17 лет</span><span class="pill">фигурное катание</span><span class="pill">спортивная академия</span><a class="scroll" href="#profile">читать досье ↓</a></div>
+ </div>
+
+ <section id="profile">
+  <div class="heading"><span class="index">01</span><h2>Коротко о ней</h2><span class="hint">основные сведения</span></div>
+  <div class="cards">
+   <div class="card"><small>Имя</small><strong>Яэ Мико</strong></div>
+   <div class="card"><small>Возраст</small><strong>17 лет</strong></div>
+   <div class="card"><small>Увлечение</small><strong>Фигурное катание</strong><p>Занятие, которое с детства стало важной частью её жизни.</p></div>
+   <div class="card"><small>Новый этап</small><strong>Спортивная академия</strong><p>Она успешно прошла вступительный отбор и поступила в академию.</p></div>
+  </div>
+ </section>
+
+ <section id="look">
+  <div class="heading"><span class="index">02</span><h2>Внешность</h2><span class="hint">первое впечатление</span></div>
+  <div class="prose"><p>У неё утончённые черты лица, выразительные, немного хитрые глаза и длинные нежно-розовые волосы цвета сакуры.</p></div>
+ </section>
+
+ <section id="personality">
+  <div class="heading"><span class="index">03</span><h2>Характер</h2><span class="hint">больше, чем кажется</span></div>
+  <div class="prose">
+   <p>Мико весёлая, хитрая и общительная с близкими, любит шутить, подкалывать окружающих и иногда провоцировать их ради забавы. Она умная, наблюдательная и хорошо разбирается в людях.</p>
+   <p>При этом Мико довольно самоуверенная, упрямая и язвительная, не любит признавать свои ошибки и редко показывает слабость. Она перфекционистка, требовательная к себе и болезненно воспринимает неудачи, часто сравнивает свои результаты с чужими.</p>
+   <p>Из-за прошлого опыта стала осторожнее, иногда нерешительная и склонная к чрезмерным переживаниям. Боится разочаровать близких и не оправдать собственных ожиданий.</p>
+   <p>Несмотря на это, она целеустремлённая, дисциплинированная и трудолюбивая. За игривым характером скрывается чувствительная девушка, которой порой трудно говорить о своих переживаниях, но которая очень дорожит близкими и нуждается в поддержке, даже если не всегда готова это показать.</p>
+  </div>
+ </section>
+
+ <section id="past">
+  <div class="heading"><span class="index">04</span><h2>Её история</h2><span class="hint">путь к возвращению</span></div>
+  <div class="prose">
+   <p>С самого детства Мико занималась фигурным катанием. Мама привела её на первый урок, и со временем обычное увлечение стало важной частью её жизни. Мико привыкла к постоянным тренировкам, высоким требованиям и стремлению к идеалу. Она искренне любила лёд, ведь именно там чувствовала себя свободной. Со временем девушка стала перспективной фигуристкой, отличалась хорошей техникой и артистичностью, но за её успехами скрывались перфекционизм и страх разочаровать близких.</p>
+   <p>В пятнадцать лет во время тренировки Мико получила травму лодыжки, из-за которой ей пришлось надолго оставить спорт. Период восстановления оказался непростым, особенно тяжело ей было наблюдать за успехами других фигуристов, пока сама она не могла тренироваться. Реабилитация заняла немало времени, но в итоге травма полностью зажила: к семнадцати годам Мико восстановилась и больше не имела физических ограничений, связанных с прежним повреждением. И всё же психологически возвращение давалось ей сложнее. Она боялась снова получить травму, сомневалась в своих силах и постоянно сравнивала себя с прежней версией. Мико старалась не говорить о катании, хотя в глубине души очень по нему скучала.</p>
+   <p>В семнадцать лет подруга предложила ей поступить в спортивную академию. Сначала Мико отнеслась к этой идее скептически, боясь оказаться слабее остальных и не справиться с нагрузками. Но со временем она поняла, что не хочет навсегда отказываться от любимого дела из-за прошлого опыта, и решила попробовать снова.</p>
+   <p>На подготовку к поступлению у неё было четыре месяца. Мико начала постепенно возвращаться к тренировкам. Несмотря на то что травма уже полностью зажила, ей требовалось заново обрести уверенность на льду и вернуть прежнюю спортивную форму. Первые занятия оказались гораздо тяжелее, чем она ожидала. Каждый выход на лёд сопровождался волнением, а перед выполнением некоторых элементов она невольно вспоминала прошлую травму. Ей было трудно наблюдать за тем, как другие фигуристы справляются с тем, что самой ей давалось с огромным трудом. Мико злилась на себя, расстраивалась из-за ошибок и порой едва сдерживала слёзы после неудачных тренировок.</p>
+   <p>Не раз ей хотелось всё бросить. Иногда она уже собирала сумку, убеждая себя, что больше не обязана проходить через это, но каждый раз останавливалась, возвращалась на лёд и пробовала снова. За все четыре месяца она не пропустила ни одного занятия. Она тренировалась упорно и последовательно, постепенно возвращая забытые навыки, технику, выносливость и уверенность. Даже в самые тяжёлые дни Мико находила в себе силы попробовать ещё раз. Первые удачные элементы стали для неё маленькими победами, а моменты, когда ей удавалось выполнить то, что раньше казалось невозможным, возвращали ей настоящую радость от катания.</p>
+   <p>Упорная подготовка принесла результат. За четыре месяца Мико восстановила большую часть прежних навыков и достигла уровня, достаточного для поступления. Она успешно прошла вступительный отбор и стала ученицей спортивной академии. Для неё это было не случайным везением, а итогом долгой работы, дисциплины и всех тренировок, которые она не бросила, даже когда хотелось сдаться.</p>
+   <p>Однако поступление стало не концом испытаний, а началом нового этапа. В академии высокие требования, серьёзная конкуренция и интенсивные тренировки. Здесь ей предстоит поддерживать форму, совершенствовать технику, вспоминать элементы, которые она выполняла до перерыва, осваивать новые и привыкать к более серьёзным нагрузкам. Теперь Мико важно не только соответствовать уровню академии, но и постепенно становиться сильнее как спортсменка.</p>
+   <p>Несмотря на достигнутый результат, Мико всё ещё бывает слишком требовательной к себе. Она болезненно воспринимает ошибки, иногда сравнивает себя с другими и боится не оправдать ожиданий. Но теперь она учится замечать собственный прогресс, принимать неудачи и не сдаваться после первых трудностей. Её главная цель — не просто закрепиться в академии и стать сильной фигуристкой, а вернуть себе ту радость от катания, которую она когда-то потеряла.</p>
+  </div>
+ </section>
+
+ <section id="notes">
+  <div class="heading"><span class="index">05</span><h2>Небольшие детали</h2><span class="hint">за пределами катка</span></div>
+  <div class="feature"><p>Мико не любит показывать окружающим свою неуверенность, поэтому даже в самые тяжёлые моменты старается сохранять привычный весёлый и самоуверенный вид. Ей сложно просить о помощи, поскольку она привыкла справляться со всем самостоятельно. Однако поддержка близких для неё гораздо важнее, чем она готова признать. В академии ей предстоит не только совершенствоваться как спортсменке, но и научиться относиться к себе менее строго.</p></div>
+ </section>
+</main>
+<footer>личное досье Яэ Мико <b>@nsuann</b></footer>
+</body>
+</html>
